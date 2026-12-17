@@ -1,10 +1,10 @@
 {
   "state": "success",
-  "attemptedAt": "2026-12-16T09:57:21+08:00",
-  "lastSuccessAt": "2026-12-16T09:57:21+08:00",
-  "snapshotDate": "2026-12-15",
+  "attemptedAt": "2026-12-17T09:47:43+08:00",
+  "lastSuccessAt": "2026-12-17T09:47:43+08:00",
+  "snapshotDate": "2026-12-16",
   "rows": 500,
-  "version": "20261216-095721-5fe83671",
+  "version": "20261217-094743-1c11de22",
   "collectionMode": "在线获取公开目录",
   "nextDailyTime": "09:00",
   "timezone": "Asia/Shanghai"
