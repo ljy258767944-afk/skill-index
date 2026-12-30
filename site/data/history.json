@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "date": "2026-12-30",
+      "snapshotDate": "2026-12-29",
+      "count": 500,
+      "path": "data/archive/2026-12-30.json"
+    },
+    {
       "date": "2026-12-29",
       "snapshotDate": "2026-12-28",
       "count": 500,
